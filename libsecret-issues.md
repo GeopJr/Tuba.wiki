@@ -13,3 +13,13 @@ flatpak override --user --talk-name=org.freedesktop.secrets dev.geopjr.Tuba
 Or with [Flatseal](https://flathub.org/apps/details/com.github.tchx84.Flatseal), by adding `org.freedesktop.secrets` in the **Session Bus** > **Talk** list of Tuba.
 
 > Above text was taken and adapted from [Fractal](https://gitlab.gnome.org/GNOME/fractal/-/blob/686de7b5b62377a13442bd6311553cf64d48edce/README.md)
+
+If the above didn't work, you can give allowing Tuba to access the `session-bus` socket a try:
+
+```
+flatpak override --user --socket=session-bus dev.geopjr.Tuba
+```
+
+Or with [Flatseal](https://flathub.org/apps/details/com.github.tchx84.Flatseal), by turning on `D-Bus session-bus` under the **Socket** category on Tuba.
+
+> Above text was originally written by [@AtlasC0R3](https://github.com/AtlasC0R3) on https://github.com/GeopJr/Tuba/issues/120#issuecomment-1517982484
