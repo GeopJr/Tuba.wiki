@@ -14,6 +14,8 @@ Tuba, like most GTK apps, use GdkPixbuf to handle images. While it can handle mo
   '';
 ```
 
+> By [algernon](https://trunk.mad-scientist.club/@algernon)
+
 # Flatpak
 
 The flatpak includes the `webp-pixbuf-loader`. As far as I know, no backends use any other of the newer formats so no other loaders are included. If you notice any, do let us know!
