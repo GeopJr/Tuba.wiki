@@ -2,19 +2,19 @@ Tuba, like most GTK apps, use GdkPixbuf to handle images. While it can handle mo
 
 # Nix
 
+As packaged in `nixpkgs`, Tuba is not packaged with the `webp-pixbuf-loader` being available to it. To make it so, change your configuration to install Tuba with an override like the one below:
+
 ```nix
+(pkgs.tuba.overrideAttrs (old: {
   postInstall = ''
     export GDK_PIXBUF_MODULE_FILE="${gnome._gdkPixbufCacheBuilder_DO_NOT_USE {
       extraLoaders = [
-        pkgs.librsvg
         pkgs.webp-pixbuf-loader
-        pkgs.libheif.out
       ];
     }}"
   '';
+}))
 ```
-
-> By [algernon](https://trunk.mad-scientist.club/@algernon)
 
 # Flatpak
 
