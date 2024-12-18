@@ -1,6 +1,6 @@
 Tuba doesn’t store your **password**, but it stores your **access token**.
 
-Any version that is not sandboxed relies on software that implements the [Secret Service API](https://www.freedesktop.org/wiki/Specifications/secret-storage-spec/) to store those secrets. Therefore, you need to have software providing that service on your system, like gnome-keyring, KeepassXC ([setup guide](https://avaldes.co/2020/01/28/secret-service-keepassxc.html)), or a recent version of KWallet. If you are using GNOME this should just work.
+Any version that is not running inside Flatpak relies on software that implements the [Secret Service API](https://www.freedesktop.org/wiki/Specifications/secret-storage-spec/) to store those secrets. Therefore, you need to have software providing that service on your system, like gnome-keyring, KeepassXC ([setup guide](https://avaldes.co/2020/01/28/secret-service-keepassxc.html)), or a recent version of KWallet. If you are using GNOME this should just work.
 
 ## Flatpak
 
